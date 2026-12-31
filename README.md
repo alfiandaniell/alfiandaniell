@@ -5,7 +5,7 @@
 <h3 align="center">Computer Science Student | Multimedia &amp; Graphic Software</h3>
 
 <p align="center">
-  <b>Universiti Teknologi Malaysia</b> · Aspiring Software Engineer
+  <b>Universiti Teknologi Malaysia</b> · Aspiring Game Developer
 </p>
 
 <p align="center">
@@ -18,7 +18,7 @@
 <tr>
 <td width="50%" valign="top">
 <h3>About Me</h3>
-<p>Hi, I'm Alfian, a first-year Computer Science student at UTM. I'm interested in bringing visual design and software development together.</p>
+<p>Hi, I'm Alfian, a first-year Computer Science student at UTM. I'm interested in bringing visual design and programming together to create engaging games.</p>
 <p>I enjoy learning through group projects, multimedia work and programming practice.</p>
 <h3>Academic Background</h3>
 <ul>
@@ -31,7 +31,7 @@
 <ul>
 <li>Programming fundamentals and C++</li>
 <li>Visual design and multimedia</li>
-<li>Software engineering foundations</li>
+<li>Game development and software design fundamentals</li>
 <li>CGMA and PERSAKA student communities</li>
 </ul>
 </td>
@@ -57,6 +57,10 @@
 </td>
 </tr>
 </table>
+
+## Career Goal
+
+I aim to become a game developer, combining programming, graphics and multimedia to build interactive games and memorable player experiences.
 
 ## GitHub Statistics
 
