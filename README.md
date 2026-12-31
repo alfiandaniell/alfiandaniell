@@ -1,153 +1,99 @@
-<div align="center">
+<p align="center"><img src="assets/graphics-motion.svg" alt="Animated 3D wireframe torus in gold and violet" width="900" /></p>
 
-<!-- TODO: add a clear, professional photo at assets/profile.jpg -->
-<img src="assets/profile.jpg" alt="Alfian Daniell" width="150" />
+<h1 align="center">Alfian Daniell</h1>
 
-# Alfian Daniell
+<h3 align="center">Computer Science Student | Multimedia &amp; Graphic Software</h3>
 
-**First-Year Computer Science Student (Multimedia & Graphic Software)**
-Universiti Teknologi Malaysia (UTM)
-
-*Aspiring software engineer bridging creativity and code*
-
-![UTM](https://img.shields.io/badge/UTM-Faculty%20of%20Computing-800000?style=for-the-badge&labelColor=0d1117)
-![Course](https://img.shields.io/badge/SECP1513-TIS%20E--Portfolio-00B4D8?style=for-the-badge&labelColor=0d1117)
-![Status](https://img.shields.io/badge/Status-Learning%20%26%20Building-00C853?style=for-the-badge&labelColor=0d1117)
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Alfian%20Daniell-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/alfian-daniell-a132b9443)
-
-</div>
-
----
-
-## 📑 Contents
-
-[About](#-about-me) · [GitHub Card](#-github-card) · [Education](#-education) · [Involvement](#-position--involvement) · [Skills](#-skills) · [Assignments](#-assignments) · [Reflections](#-reflections) · [Projects](#-projects) · [Credits](#-credits) · [Contact](#-connect-with-me)
-
----
-
-## 👤 About Me
-
-I'm building my foundation in software development, computer graphics and multimedia. I learn best by doing, so I use projects and hands-on practice to grow my skills and create engaging digital experiences.
-
-This GitHub e-portfolio is my record of work and learning for **Technology and Information System (SECP1513)**, Semester I 2025/2026, Faculty of Computing, UTM Johor Bahru.
-
-| | |
-|---|---|
-| 🎓 **Studying** | Bachelor of Computer Science (Multimedia & Graphic Software) with Honours |
-| 🎨 **Interests** | Computer graphics, multimedia, creative coding |
-| 🚀 **Goal** | Software engineer |
-| 🤝 **Communities** | CGMA and PERSAKA |
-
----
-
-## 🖥️ GitHub Card
-
-<!-- TODO: replace both "yourname" with your GitHub username. To change the look, design a card at githubcard.com and paste its embed code here. -->
 <p align="center">
-  <a href="https://githubcard.com/yourname/card?utm_source=github&amp;utm_medium=readme&amp;template=profile-instrument-identity"><img src="https://githubcard.com/yourname.svg?template=profile-instrument-identity" alt="GitHub profile card" width="600" /></a>
+  <b>Universiti Teknologi Malaysia</b> · Aspiring Software Engineer
 </p>
 
----
+<p align="center">
+  <img src="https://img.shields.io/badge/UTM%20Faculty%20of%20Computing-8B6508?style=flat-square" alt="UTM Faculty of Computing" />
+  <img src="https://img.shields.io/badge/Year%201-8B6508?style=flat-square" alt="Year 1" />
+  <img src="https://img.shields.io/badge/Status-Learning%20%26%20Building-D4AF37?style=flat-square" alt="Learning and building" />
+</p>
 
-## 🎓 Education
+<table>
+<tr>
+<td width="50%" valign="top">
+<h3>About Me</h3>
+<p>Hi, I'm Alfian, a first-year Computer Science student at UTM. I'm interested in bringing visual design and software development together.</p>
+<p>I enjoy learning through group projects, multimedia work and programming practice.</p>
+<h3>Academic Background</h3>
+<ul>
+<li>Universiti Teknologi Malaysia</li>
+<li>Computer Science (Graphics and Multimedia Software)</li>
+<li>Kolej Matrikulasi Johor · Computer Science (2025–2026)</li>
+<li>Coursework: SECP1513 Technology and Information System</li>
+</ul>
+<h3>Current Focus</h3>
+<ul>
+<li>Programming fundamentals and C++</li>
+<li>Visual design and multimedia</li>
+<li>Software engineering foundations</li>
+<li>CGMA and PERSAKA student communities</li>
+</ul>
+</td>
+<td width="50%" valign="top">
+<h3>Skills &amp; Tools</h3>
+<p><img src="https://img.shields.io/badge/C%2B%2B-8B6508?style=flat-square&logo=cplusplus&logoColor=white" alt="C++" />
+<img src="https://img.shields.io/badge/GitHub-333333?style=flat-square&logo=github&logoColor=white" alt="GitHub" /></p>
+<table>
+<tr><th>Area</th><th>Focus</th></tr>
+<tr><td>Programming</td><td>C++ fundamentals</td></tr>
+<tr><td>Multimedia</td><td>Video editing and subtitles</td></tr>
+<tr><td>Design</td><td>Posters and newsletters</td></tr>
+<tr><td>Hardware</td><td>PC assembly lab</td></tr>
+<tr><td>Collaboration</td><td>Group projects and interviews</td></tr>
+</table>
+<h3>Featured Work</h3>
+<ul>
+<li><a href="https://youtu.be/DjM271c-T6g">NALI 2026 AI Video</a></li>
+<li><a href="#tis-coursework">TIS coursework</a></li>
+</ul>
+<h3>Connect</h3>
+<p><a href="https://www.linkedin.com/in/alfian-daniell-a132b9443/">LinkedIn</a> · <a href="https://github.com/alfiandaniell">GitHub</a></p>
+</td>
+</tr>
+</table>
 
-| Institution | Programme | Period |
-|---|---|---|
-| **Universiti Teknologi Malaysia (UTM)** | Bachelor of Computer Science (Multimedia & Graphic Software) with Honours | Oct 2026 to present |
-| **Kolej Matrikulasi Johor** | Matriculation programme | *add years* |
+## GitHub Statistics
 
-## 💼 Position & Involvement
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=alfiandaniell&show_icons=true&theme=transparent&title_color=D4AF37&icon_color=D4AF37&hide_border=true" alt="GitHub statistics" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=alfiandaniell&layout=compact&theme=transparent&title_color=D4AF37&hide_border=true" alt="Most used languages" />
+</p>
 
-- **Member**, Computer Graphics and Multimedia Association (CGMA), UTM
-- **PERSAKA** (Persatuan Mahasiswa Sains Komputer UTM), the Computer Science Students' Association, *add your role*
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=alfiandaniell&theme=transparent&ring=D4AF37&fire=D4AF37&currStreakLabel=D4AF37&hide_border=true" alt="Contribution streak" />
+</p>
+
+## Student Involvement
+
+- Member, Computer Graphics and Multimedia Association (CGMA), UTM
+- Member, Persatuan Mahasiswa Sains Komputer (PERSAKA), UTM
 - Former retail sales assistant
 
-## 🛠️ Skills
-
-<!-- TODO: list only what you have really used -->
-| Category | Skills |
-|---|---|
-| **Programming** | *add languages* |
-| **Tools** | *add tools, for example Git, VS Code, Figma* |
-| **Soft skills** | Teamwork, collaborative problem solving, communication |
-
-## 📚 Courses
+## Courses
 
 - Technology and Information System (SECP1513)
 - Digital Logic (SECR1013)
 - Discrete Structures
 - Hubungan Etnik
 
-## 🏆 Certificates, Honors & Awards
+## TIS Coursework
 
-<!-- TODO: add certificates, completed courses and awards -->
-- *Add certificate or award, issuer, year*
+Technology and Information System (SECP1513) · UTM · Semester I 2026/2027
 
----
-
-## 🗂️ Assignments
-
-| # | Assignment | Date | Files / Evidence | Reflection |
-|:-:|---|---|---|:-:|
-| 1 | Industry Talk | *add* | [Report / poster](assignments/industry-talk/) | [Read](#1-industry-talk) |
-| 2 | Industry Visit | *add* | [Report / video](assignments/industry-visit/) | [Read](#2-industry-visit) |
-| 3 | PC Assemble (Lab) | *add* | [Report / photos](assignments/pc-assemble/) | [Read](#3-pc-assemble-lab) |
-| 4 | Design Thinking (Low Fidelity Prototype) | *add* | [Prototype](assignments/design-thinking/) | [Read](#4-design-thinking-low-fidelity-prototype) |
-
-<!-- The rubric counts six assignments. If your lecturer gave two more, add rows 5 and 6 here and matching reflections below. -->
-
----
-
-## 💭 Reflections
-
-> Each reflection is written in my own words. Sources and photos from other people are credited in the Credits section.
-
-### 1. Industry Talk
-
-- **What I gained:** *summarize what you learned*
-- **Suggested improvements:** *what could make it better*
-- **Other thoughts:** *your opinion, ideas and creativity*
-
-### 2. Industry Visit
-
-- **What I gained:** *summarize what you learned*
-- **Suggested improvements:** *what could make it better*
-- **Other thoughts:** *your opinion, ideas and creativity*
-
-### 3. PC Assemble (Lab)
-
-- **What I gained:** *summarize what you learned*
-- **Suggested improvements:** *what could make it better*
-- **Other thoughts:** *your opinion, ideas and creativity*
-
-### 4. Design Thinking (Low Fidelity Prototype)
-
-- **What I gained:** *summarize what you learned*
-- **Suggested improvements:** *what could make it better*
-- **Other thoughts:** *your opinion, ideas and creativity*
-
----
-
-## 🚀 Projects
-
-| Project | Description | Built with |
+| Assignment | Work | Learning post |
 |---|---|---|
-| **[Project name](link-to-project)** | Briefly describe what it does | *add tools* |
+| 1 | NALI 2026 AI video | [Reflection](https://www.linkedin.com/feed/update/urn:li:activity:7542486220686213120/) · [Video](https://youtu.be/DjM271c-T6g) |
+| 2 | Industry Talk 1 infographic poster | [Reflection](https://www.linkedin.com/feed/update/urn:li:activity:7542489129356509184/) |
+| 3 | Industry Talk 3 academic report | [Reflection](https://www.linkedin.com/feed/update/urn:li:activity:7542492475337359360/) |
+| 4 | Industry Talk 4 newsletter | [Reflection](https://www.linkedin.com/feed/update/urn:li:activity:7542490869556367360/) |
+| Lab | PC assembly | [LinkedIn activity](https://www.linkedin.com/in/alfian-daniell-a132b9443/recent-activity/all/) |
 
----
+## Credits
 
-## 🔗 Credits
-
-<!-- Credit any photo, text or idea that is not yours, with a link to the original owner -->
-- *Source or image credit, with link*
-
-## 📫 Connect with Me
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Alfian%20Daniell-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/alfian-daniell-a132b9443)
-
-<div align="center">
-
-*Thanks for visiting my e-portfolio!*
-
-</div>
+The NALI video and industry talk assignments were group work. Credit belongs to my teammates and the event speakers and organisers. My learning posts describe my contributions.
