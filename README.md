@@ -18,7 +18,7 @@
 <tr>
 <td width="50%" valign="top">
 <h3>About Me</h3>
-<p>Hi, I'm Alfian, a first-year Computer Science student at UTM. I'm interested in bringing visual design and programming together to create engaging games.</p>
+<p>Hi, I'm Alfian, a first-year Computer Science student at UTM. My goal is to become a game developer, combining programming, visual design and multimedia to create engaging games.</p>
 <p>I enjoy learning through group projects, multimedia work and programming practice.</p>
 <h3>Academic Background</h3>
 <ul>
@@ -38,6 +38,7 @@
 <td width="50%" valign="top">
 <h3>Skills &amp; Tools</h3>
 <p><img src="https://img.shields.io/badge/C%2B%2B-8B6508?style=flat-square&logo=cplusplus&logoColor=white" alt="C++" />
+<img src="https://img.shields.io/badge/VS%20Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white" alt="Visual Studio Code" />
 <img src="https://img.shields.io/badge/GitHub-333333?style=flat-square&logo=github&logoColor=white" alt="GitHub" /></p>
 <table>
 <tr><th>Area</th><th>Focus</th></tr>
