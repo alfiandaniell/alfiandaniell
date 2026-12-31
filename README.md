@@ -1,4 +1,4 @@
-<p align="center"><img src="assets/graphics-motion.svg" alt="Animated 3D wireframe torus in gold and violet" width="900" /></p>
+<p align="center"><img src="assets/retro-pixel-banner.svg" alt="Alfian Daniell in gold pixel art with an animated retro game scene" width="900" /></p>
 
 <h1 align="center">Alfian Daniell</h1>
 
@@ -99,6 +99,10 @@ Technology and Information System (SECP1513) · UTM · Semester I 2026/2027
 ## Credits
 
 The NALI video and industry talk assignments were group work. Credit belongs to my teammates and the event speakers and organisers. My learning posts describe my contributions.
+
+## Graphics Lab
+
+<p align="center"><img src="assets/graphics-motion.svg" alt="Animated 3D wireframe torus in gold and violet" width="900" /></p>
 
 ## 📊 GitHub Activity
 
