@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="68" viewBox="0 0 560 68" role="img" aria-label="Alfian Daniell">
+<title>Alfian Daniell</title>
+<defs>
+<linearGradient id="gold" x2="0" y2="1"><stop stop-color="#ffe29a"/><stop offset="1" stop-color="#d99b39"/></linearGradient>
+<clipPath id="typing"><rect x="112" y="5" width="336" height="55"><animate attributeName="width" values="0;24;48;72;96;120;144;168;192;216;240;264;288;312;336;336;0" keyTimes="0.000;0.035;0.070;0.105;0.140;0.175;0.210;0.245;0.280;0.315;0.350;0.385;0.420;0.455;0.490;0.930;1" calcMode="discrete" dur="6s" repeatCount="indefinite"/></rect></clipPath>
+</defs>
+<g font-family="monospace" font-size="39" font-weight="bold" clip-path="url(#typing)">
+<text x="112" y="49" textLength="336" lengthAdjust="spacingAndGlyphs" fill="#7950aa">Alfian Daniell</text>
+<text x="112" y="45" textLength="336" lengthAdjust="spacingAndGlyphs" fill="url(#gold)">Alfian Daniell</text>
+</g>
+<rect x="448" y="13" width="4" height="36" rx="1" fill="#bf91ff">
+<animate attributeName="x" values="112;136;160;184;208;232;256;280;304;328;352;376;400;424;448;448;112" keyTimes="0.000;0.035;0.070;0.105;0.140;0.175;0.210;0.245;0.280;0.315;0.350;0.385;0.420;0.455;0.490;0.930;1" calcMode="discrete" dur="6s" repeatCount="indefinite"/>
+<animate attributeName="opacity" values="1;1;0;0;1" keyTimes="0;.42;.5;.75;1" dur="1s" repeatCount="indefinite"/>
+</rect>
+</svg>
