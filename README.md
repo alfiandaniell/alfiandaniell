@@ -70,15 +70,6 @@
 I aim to become a game developer, combining programming, graphics and multimedia to build interactive games and memorable player experiences.
 
 
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=alfiandaniell&show_icons=true&theme=transparent&title_color=D4AF37&icon_color=D4AF37&hide_border=true" alt="GitHub statistics" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=alfiandaniell&layout=compact&theme=transparent&title_color=D4AF37&hide_border=true" alt="Most used languages" />
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=alfiandaniell&theme=transparent&ring=D4AF37&fire=D4AF37&currStreakLabel=D4AF37&hide_border=true" alt="Contribution streak" />
-</p>
-
 ## Student Involvement
 
 - Member, Computer Graphics and Multimedia Association (CGMA), UTM
@@ -110,3 +101,12 @@ Technology and Information System (SECP1513) · UTM · Semester I 2026/2027
 The NALI video and industry talk assignments were group work. Credit belongs to my teammates and the event speakers and organisers. My learning posts describe my contributions.
 
 ## 📊 GitHub Activity
+
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=alfiandaniell&show_icons=true&theme=transparent&title_color=D4AF37&icon_color=D4AF37&hide_border=true" alt="GitHub statistics" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=alfiandaniell&layout=compact&theme=transparent&title_color=D4AF37&hide_border=true" alt="Most used languages" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=alfiandaniell&theme=transparent&ring=D4AF37&fire=D4AF37&currStreakLabel=D4AF37&hide_border=true" alt="Contribution streak" />
+</p>
