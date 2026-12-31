@@ -1,15 +1,11 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="560" height="68" viewBox="0 0 560 68" role="img" aria-label="Alfian Daniell">
-<title>Alfian Daniell</title>
-<defs>
-<linearGradient id="gold" x2="0" y2="1"><stop stop-color="#ffe29a"/><stop offset="1" stop-color="#d99b39"/></linearGradient>
-<clipPath id="typing"><rect x="112" y="5" width="336" height="55"><animate attributeName="width" values="0;24;48;72;96;120;144;168;192;216;240;264;288;312;336;336;0" keyTimes="0.000;0.035;0.070;0.105;0.140;0.175;0.210;0.245;0.280;0.315;0.350;0.385;0.420;0.455;0.490;0.930;1" calcMode="discrete" dur="6s" repeatCount="indefinite"/></rect></clipPath>
-</defs>
-<g font-family="monospace" font-size="39" font-weight="bold" clip-path="url(#typing)">
-<text x="112" y="49" textLength="336" lengthAdjust="spacingAndGlyphs" fill="#7950aa">Alfian Daniell</text>
-<text x="112" y="45" textLength="336" lengthAdjust="spacingAndGlyphs" fill="url(#gold)">Alfian Daniell</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="68" viewBox="0 0 900 68" role="img" aria-label="MUHAMMAD ALFIAN DANIELL BIN ABDUR RAZZAQ">
+<title>MUHAMMAD ALFIAN DANIELL BIN ABDUR RAZZAQ</title>
+<defs><clipPath id="typing"><rect x="45" y="5" width="810" height="55"><animate attributeName="width" values="0;20.25;40.5;60.75;81;101.25;121.5;141.75;162;182.25;202.5;222.75;243;263.25;283.5;303.75;324;344.25;364.5;384.75;405;425.25;445.5;465.75;486;506.25;526.5;546.75;567;587.25;607.5;627.75;648;668.25;688.5;708.75;729;749.25;769.5;789.75;810;810;0" keyTimes="0;0.0138;0.0275;0.0413;0.055;0.0688;0.0825;0.0963;0.11;0.1237;0.1375;0.1513;0.165;0.1788;0.1925;0.2062;0.22;0.2338;0.2475;0.2613;0.275;0.2888;0.3025;0.3163;0.33;0.3438;0.3575;0.3713;0.385;0.3988;0.4125;0.4263;0.44;0.4538;0.4675;0.4813;0.495;0.5088;0.5225;0.5363;0.55;0.94;1" calcMode="discrete" dur="7s" repeatCount="indefinite"/></rect></clipPath></defs>
+<g font-family="monospace" font-size="34" font-weight="bold" clip-path="url(#typing)">
+<text x="45" y="49" textLength="810" lengthAdjust="spacingAndGlyphs" fill="#000000" stroke="#000000" stroke-width="3" stroke-linejoin="round">MUHAMMAD ALFIAN DANIELL BIN ABDUR RAZZAQ</text>
+<text x="45" y="45" textLength="810" lengthAdjust="spacingAndGlyphs" fill="#ffffff" stroke="#000000" stroke-width="1.4" paint-order="stroke">MUHAMMAD ALFIAN DANIELL BIN ABDUR RAZZAQ</text>
 </g>
-<rect x="448" y="13" width="4" height="36" rx="1" fill="#bf91ff">
-<animate attributeName="x" values="112;136;160;184;208;232;256;280;304;328;352;376;400;424;448;448;112" keyTimes="0.000;0.035;0.070;0.105;0.140;0.175;0.210;0.245;0.280;0.315;0.350;0.385;0.420;0.455;0.490;0.930;1" calcMode="discrete" dur="6s" repeatCount="indefinite"/>
+<rect x="855" y="13" width="4" height="36" fill="#ffffff" stroke="#000000" stroke-width="1">
+<animate attributeName="x" values="45;65.25;85.5;105.75;126;146.25;166.5;186.75;207;227.25;247.5;267.75;288;308.25;328.5;348.75;369;389.25;409.5;429.75;450;470.25;490.5;510.75;531;551.25;571.5;591.75;612;632.25;652.5;672.75;693;713.25;733.5;753.75;774;794.25;814.5;834.75;855;855;45" keyTimes="0;0.0138;0.0275;0.0413;0.055;0.0688;0.0825;0.0963;0.11;0.1237;0.1375;0.1513;0.165;0.1788;0.1925;0.2062;0.22;0.2338;0.2475;0.2613;0.275;0.2888;0.3025;0.3163;0.33;0.3438;0.3575;0.3713;0.385;0.3988;0.4125;0.4263;0.44;0.4538;0.4675;0.4813;0.495;0.5088;0.5225;0.5363;0.55;0.94;1" calcMode="discrete" dur="7s" repeatCount="indefinite"/>
 <animate attributeName="opacity" values="1;1;0;0;1" keyTimes="0;.42;.5;.75;1" dur="1s" repeatCount="indefinite"/>
-</rect>
-</svg>
+</rect></svg>
