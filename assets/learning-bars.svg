@@ -1,40 +1,312 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="760" height="224" viewBox="0 0 760 224" role="img" aria-label="Currently exploring C++ Programming 4 of 5, Computer Graphics 3 of 5, Game Development 2 of 5">
-<title>Currently Exploring</title>
-<defs>
-<linearGradient id="gold" x2="1" y2="1"><stop stop-color="#f9d378"/><stop offset="1" stop-color="#c58a32"/></linearGradient>
-<linearGradient id="violet" x2="1" y2="1"><stop stop-color="#d4a8ff"/><stop offset="1" stop-color="#9165dc"/></linearGradient>
-</defs>
-<rect x="1" y="1" width="758" height="222" rx="14" fill="#151722" stroke="#393449"/>
-<path d="M24 19H98" stroke="#d4af37" stroke-width="2"/>
-<text x="112" y="24" fill="#d4af37" font-family="monospace" font-size="12" letter-spacing="2">LEARNING LOG</text>
-<text x="24" y="65" fill="#f4f0e9" font-family="Verdana,Arial,sans-serif" font-size="17" font-weight="bold">C++ Programming</text>
-<text x="724" y="64" text-anchor="end" fill="#c6b9d9" font-family="monospace" font-size="13">4 / 5</text>
-<rect x="24" y="73" width="133" height="13" rx="4" fill="#303044" stroke="#454158"/>
-<rect x="24" y="73" width="133" height="13" rx="4" fill="url(#gold)"><animate attributeName="opacity" values="0;0;1;1;.72;1" keyTimes="0;.04;.2;.72;.88;1" dur="4s" begin="0.00s" repeatCount="indefinite"/></rect>
-<rect x="167" y="73" width="133" height="13" rx="4" fill="#303044" stroke="#454158"/>
-<rect x="167" y="73" width="133" height="13" rx="4" fill="url(#gold)"><animate attributeName="opacity" values="0;0;1;1;.72;1" keyTimes="0;.04;.2;.72;.88;1" dur="4s" begin="0.14s" repeatCount="indefinite"/></rect>
-<rect x="310" y="73" width="133" height="13" rx="4" fill="#303044" stroke="#454158"/>
-<rect x="310" y="73" width="133" height="13" rx="4" fill="url(#gold)"><animate attributeName="opacity" values="0;0;1;1;.72;1" keyTimes="0;.04;.2;.72;.88;1" dur="4s" begin="0.28s" repeatCount="indefinite"/></rect>
-<rect x="453" y="73" width="133" height="13" rx="4" fill="#303044" stroke="#454158"/>
-<rect x="453" y="73" width="133" height="13" rx="4" fill="url(#gold)"><animate attributeName="opacity" values="0;0;1;1;.72;1" keyTimes="0;.04;.2;.72;.88;1" dur="4s" begin="0.42s" repeatCount="indefinite"/></rect>
-<rect x="596" y="73" width="133" height="13" rx="4" fill="#303044" stroke="#454158"/>
-<text x="24" y="122" fill="#f4f0e9" font-family="Verdana,Arial,sans-serif" font-size="17" font-weight="bold">Computer Graphics</text>
-<text x="724" y="121" text-anchor="end" fill="#c6b9d9" font-family="monospace" font-size="13">3 / 5</text>
-<rect x="24" y="130" width="133" height="13" rx="4" fill="#303044" stroke="#454158"/>
-<rect x="24" y="130" width="133" height="13" rx="4" fill="url(#violet)"><animate attributeName="opacity" values="0;0;1;1;.72;1" keyTimes="0;.04;.2;.72;.88;1" dur="4s" begin="0.20s" repeatCount="indefinite"/></rect>
-<rect x="167" y="130" width="133" height="13" rx="4" fill="#303044" stroke="#454158"/>
-<rect x="167" y="130" width="133" height="13" rx="4" fill="url(#violet)"><animate attributeName="opacity" values="0;0;1;1;.72;1" keyTimes="0;.04;.2;.72;.88;1" dur="4s" begin="0.34s" repeatCount="indefinite"/></rect>
-<rect x="310" y="130" width="133" height="13" rx="4" fill="#303044" stroke="#454158"/>
-<rect x="310" y="130" width="133" height="13" rx="4" fill="url(#violet)"><animate attributeName="opacity" values="0;0;1;1;.72;1" keyTimes="0;.04;.2;.72;.88;1" dur="4s" begin="0.48s" repeatCount="indefinite"/></rect>
-<rect x="453" y="130" width="133" height="13" rx="4" fill="#303044" stroke="#454158"/>
-<rect x="596" y="130" width="133" height="13" rx="4" fill="#303044" stroke="#454158"/>
-<text x="24" y="179" fill="#f4f0e9" font-family="Verdana,Arial,sans-serif" font-size="17" font-weight="bold">Game Development</text>
-<text x="724" y="178" text-anchor="end" fill="#c6b9d9" font-family="monospace" font-size="13">2 / 5</text>
-<rect x="24" y="187" width="133" height="13" rx="4" fill="#303044" stroke="#454158"/>
-<rect x="24" y="187" width="133" height="13" rx="4" fill="url(#gold)"><animate attributeName="opacity" values="0;0;1;1;.72;1" keyTimes="0;.04;.2;.72;.88;1" dur="4s" begin="0.40s" repeatCount="indefinite"/></rect>
-<rect x="167" y="187" width="133" height="13" rx="4" fill="#303044" stroke="#454158"/>
-<rect x="167" y="187" width="133" height="13" rx="4" fill="url(#gold)"><animate attributeName="opacity" values="0;0;1;1;.72;1" keyTimes="0;.04;.2;.72;.88;1" dur="4s" begin="0.54s" repeatCount="indefinite"/></rect>
-<rect x="310" y="187" width="133" height="13" rx="4" fill="#303044" stroke="#454158"/>
-<rect x="453" y="187" width="133" height="13" rx="4" fill="#303044" stroke="#454158"/>
-<rect x="596" y="187" width="133" height="13" rx="4" fill="#303044" stroke="#454158"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 220" width="760" height="220" role="img" aria-label="C++ Programming 4/5, Computer Graphics 3/5, Game Development 2/5">
+  <defs>
+    <clipPath id="panelClip">
+      <rect x="2" y="2" width="756" height="216" rx="11" />
+    </clipPath>
+
+    <clipPath id="dividerClip">
+      <rect x="28" y="40" width="704" height="4" />
+    </clipPath>
+
+    
+    <clipPath id="clipRow1">
+      <rect x="0" y="0" width="72" height="24" rx="3" />
+      <rect x="80" y="0" width="72" height="24" rx="3" />
+      <rect x="160" y="0" width="72" height="24" rx="3" />
+      <rect x="240" y="0" width="72" height="24" rx="3" />
+    </clipPath>
+
+    <clipPath id="clipRow2">
+      <rect x="0" y="0" width="72" height="24" rx="3" />
+      <rect x="80" y="0" width="72" height="24" rx="3" />
+      <rect x="160" y="0" width="72" height="24" rx="3" />
+    </clipPath>
+
+    <clipPath id="clipRow3">
+      <rect x="0" y="0" width="72" height="24" rx="3" />
+      <rect x="80" y="0" width="72" height="24" rx="3" />
+    </clipPath>
+
+    <linearGradient id="panelBg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0E0B18" />
+      <stop offset="100%" stop-color="#171129" />
+    </linearGradient>
+
+    <linearGradient id="segGold" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFF0A0" />
+      <stop offset="28%" stop-color="#E5C04A" />
+      <stop offset="72%" stop-color="#D4AF37" />
+      <stop offset="100%" stop-color="#8B6508" />
+    </linearGradient>
+
+    <linearGradient id="segGoldAlt" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFE885" />
+      <stop offset="30%" stop-color="#D4AF37" />
+      <stop offset="100%" stop-color="#7A5606" />
+    </linearGradient>
+
+    <linearGradient id="sheenGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0" />
+      <stop offset="45%" stop-color="#FFFBE0" stop-opacity="0.55" />
+      <stop offset="55%" stop-color="#FFFFFF" stop-opacity="0.72" />
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0" />
+    </linearGradient>
+
+    <linearGradient id="scanGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#D4AF37" stop-opacity="0" />
+      <stop offset="50%" stop-color="#FFF2A8" stop-opacity="0.95" />
+      <stop offset="100%" stop-color="#D4AF37" stop-opacity="0" />
+    </linearGradient>
+
+    <linearGradient id="chargeGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#7C3AED" />
+      <stop offset="100%" stop-color="#F1D05A" />
+    </linearGradient>
+
+    
+    <pattern id="bgGrid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M24 0 H0 V24" fill="none" stroke="#7C3AED" stroke-opacity="0.08" stroke-width="1" />
+      <animateTransform attributeName="patternTransform" type="translate" from="0 0" to="24 24" dur="9s" repeatCount="indefinite" />
+    </pattern>
+
+    
+    <g id="slotEmpty">
+      <rect width="72" height="24" rx="3" fill="#171326" stroke="#3B2F4F" stroke-width="1.5" />
+      <rect x="4" y="4" width="64" height="4" rx="1" fill="#271F3B" />
+    </g>
+
+    
+    <g id="slotNext">
+      <rect width="72" height="24" rx="3" fill="#1A142D" stroke="#3B2F4F" stroke-width="1.2" />
+      <rect class="marching-border" x="0.75" y="0.75" width="70.5" height="22.5" rx="2.5" fill="none" stroke="#D4AF37" stroke-opacity="0.75" stroke-width="1.2" stroke-dasharray="6 4" />
+      <rect x="6" y="6" width="60" height="4" rx="1" fill="#2A2044" />
+      <rect x="6" y="15" width="60" height="3.5" rx="1.75" fill="#241B3B" />
+      <rect x="6" y="15" width="12" height="3.5" rx="1.75" fill="url(#chargeGrad)">
+        <animate attributeName="width" values="8; 56; 22; 8" keyTimes="0; 0.55; 0.85; 1" dur="3.6s" repeatCount="indefinite" />
+        <animate attributeName="opacity" values="0.65; 1; 0.8; 0.65" keyTimes="0; 0.55; 0.85; 1" dur="3.6s" repeatCount="indefinite" />
+      </rect>
+    </g>
+
+    
+    <g id="slotFilled">
+      <rect width="72" height="24" rx="3" fill="url(#segGold)" stroke="#FFE885" stroke-opacity="0.55" stroke-width="1" />
+      <rect x="3" y="2.5" width="66" height="5" rx="1" fill="#FFF8CC" fill-opacity="0.42" />
+      <rect x="3" y="19" width="66" height="2.5" rx="1" fill="#5E4104" fill-opacity="0.45" />
+    </g>
+  </defs>
+
+  <style>
+    .lbl {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Courier New", monospace;
+      font-weight: 700;
+    }
+
+    /* Sequential wave pulse across filled segments */
+    .p1 { animation: segPulse 3.6s ease-in-out 0.00s infinite; }
+    .p2 { animation: segPulse 3.6s ease-in-out 0.16s infinite; }
+    .p3 { animation: segPulse 3.6s ease-in-out 0.32s infinite; }
+    .p4 { animation: segPulse 3.6s ease-in-out 0.48s infinite; }
+
+    .marching-border {
+      animation: march 1.4s linear infinite;
+    }
+
+    .cube-float {
+      animation: floatY 2.6s ease-in-out infinite;
+    }
+
+    .pad-bob {
+      animation: floatY 3.0s ease-in-out 0.6s infinite;
+    }
+
+    .plus-a {
+      animation: softBlink 2.2s ease-in-out infinite;
+    }
+
+    .plus-b {
+      animation: softBlink 2.2s ease-in-out 1.1s infinite;
+    }
+
+    .btn-a {
+      animation: btnBlink 1.8s steps(2, start) infinite;
+    }
+
+    .btn-b {
+      animation: btnBlink 1.8s steps(2, start) 0.9s infinite;
+    }
+
+    .live-dot {
+      animation: dotPulse 1.6s ease-in-out infinite;
+    }
+
+    .score-glow {
+      animation: scorePulse 3.6s ease-in-out infinite;
+    }
+
+    @keyframes segPulse {
+      0%, 100% { opacity: 0.88; }
+      14% { opacity: 1; }
+      32% { opacity: 0.92; }
+    }
+
+    @keyframes march {
+      from { stroke-dashoffset: 0; }
+      to { stroke-dashoffset: -20; }
+    }
+
+    @keyframes floatY {
+      0%, 100% { transform: translateY(0); }
+      50% { transform: translateY(-2.5px); }
+    }
+
+    @keyframes softBlink {
+      0%, 100% { opacity: 0.65; }
+      50% { opacity: 1; }
+    }
+
+    @keyframes btnBlink {
+      0%, 49% { opacity: 1; }
+      50%, 100% { opacity: 0.35; }
+    }
+
+    @keyframes dotPulse {
+      0%, 100% { opacity: 0.35; }
+      50% { opacity: 1; }
+    }
+
+    @keyframes scorePulse {
+      0%, 35%, 100% { opacity: 0.85; }
+      50% { opacity: 1; }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      * { animation: none !important; }
+    }
+  </style>
+
+  
+  <rect x="1" y="1" width="758" height="218" rx="12" fill="url(#panelBg)" stroke="#8B6508" stroke-width="1.5" />
+  <g clip-path="url(#panelClip)">
+    <rect x="2" y="2" width="756" height="216" fill="url(#bgGrid)" />
+  </g>
+
+  
+  <g stroke="#D4AF37" stroke-width="2" fill="none">
+    <path d="M10 24 V10 H24" />
+    <path d="M736 10 H750 V24" />
+    <path d="M10 196 V210 H24" />
+    <path d="M736 210 H750 V196" />
+  </g>
+
+  
+  <g class="lbl">
+    <g transform="translate(33.5, 23.5)">
+      <rect x="-3.8" y="-3.8" width="7.6" height="7.6" fill="#D4AF37">
+        <animateTransform attributeName="transform" type="rotate" from="45" to="405" dur="8s" repeatCount="indefinite" />
+      </rect>
+    </g>
+    <text x="48" y="28" font-size="13" fill="#F1D05A" letter-spacing="2">SKILL STATS</text>
+    <circle class="live-dot" cx="614" cy="24" r="3" fill="#F1D05A" />
+    <text x="728" y="28" font-size="11" fill="#A39678" text-anchor="end" letter-spacing="1.4">YEAR 1  ·  UTM</text>
+  </g>
+
+  
+  <line x1="28" y1="42" x2="732" y2="42" stroke="#8B6508" stroke-opacity="0.45" stroke-width="1" />
+  <g clip-path="url(#dividerClip)">
+    <rect x="-90" y="41" width="110" height="2" rx="1" fill="url(#scanGrad)">
+      <animate attributeName="x" values="-90; 740; 740" keyTimes="0; 0.55; 1" dur="4.6s" repeatCount="indefinite" />
+    </rect>
+  </g>
+
+  
+  <g transform="translate(0, 68)">
+    <g transform="translate(32, 5) scale(2)">
+      <path class="plus-a" d="M2 1h1v5h-1zM0 3h5v1h-5z" fill="#D4AF37" />
+      <path class="plus-b" d="M8 1h1v5h-1zM6 3h5v1h-5z" fill="#FFE885" />
+    </g>
+    <text class="lbl" x="72" y="17" font-size="14.5" fill="#F4EBD0">C++ Programming</text>
+    <g transform="translate(280, 0)">
+      <use href="#slotEmpty" x="0" />
+      <use href="#slotEmpty" x="80" />
+      <use href="#slotEmpty" x="160" />
+      <use href="#slotEmpty" x="240" />
+      <use href="#slotNext" x="320" />
+      <use class="p1" href="#slotFilled" x="0" />
+      <use class="p2" href="#slotFilled" x="80" />
+      <use class="p3" href="#slotFilled" x="160" />
+      <use class="p4" href="#slotFilled" x="240" />
+      <g clip-path="url(#clipRow1)">
+        <polygon points="-45,0 -5,0 -23,24 -63,24" fill="url(#sheenGrad)">
+          <animateTransform attributeName="transform" type="translate" values="0 0; 420 0; 420 0" keyTimes="0; 0.44; 1" dur="3.6s" begin="0s" repeatCount="indefinite" />
+        </polygon>
+      </g>
+    </g>
+    <text class="lbl score-glow" x="726" y="17" font-size="14" fill="#FFE885" text-anchor="end">4/5</text>
+  </g>
+
+  
+  <g transform="translate(0, 114)">
+    <g transform="translate(32, 2)">
+      <g class="cube-float" fill="none" stroke-width="1.6">
+        <polygon points="10,1 19,6 19,15 10,20 1,15 1,6" stroke="#D4AF37" />
+        <polyline points="1,6 10,11 19,6" stroke="#FFE885" />
+        <line x1="10" y1="11" x2="10" y2="20" stroke="#A78BFA" />
+      </g>
+    </g>
+    <text class="lbl" x="72" y="17" font-size="14.5" fill="#F4EBD0">Computer Graphics</text>
+    <g transform="translate(280, 0)">
+      <use href="#slotEmpty" x="0" />
+      <use href="#slotEmpty" x="80" />
+      <use href="#slotEmpty" x="160" />
+      <use href="#slotNext" x="240" />
+      <use href="#slotEmpty" x="320" />
+      <use class="p1" href="#slotFilled" x="0" />
+      <use class="p2" href="#slotFilled" x="80" />
+      <use class="p3" href="#slotFilled" x="160" />
+      <g clip-path="url(#clipRow2)">
+        <polygon points="-45,0 -5,0 -23,24 -63,24" fill="url(#sheenGrad)">
+          <animateTransform attributeName="transform" type="translate" values="0 0; 420 0; 420 0" keyTimes="0; 0.44; 1" dur="3.6s" begin="0.35s" repeatCount="indefinite" />
+        </polygon>
+      </g>
+    </g>
+    <text class="lbl score-glow" x="726" y="17" font-size="14" fill="#F1D05A" text-anchor="end">3/5</text>
+  </g>
+
+  
+  <g transform="translate(0, 160)">
+    <g transform="translate(31, 4)">
+      <g class="pad-bob">
+        <rect x="0" y="0" width="22" height="14" rx="5" fill="#D4AF37" />
+        <rect x="2" y="2" width="18" height="10" rx="3.5" fill="#171326" />
+        <path d="M6 4h2v2h2v2h-2v2h-2v-2h-2v-2h2z" fill="#FFE885" />
+        <circle class="btn-a" cx="15" cy="8.5" r="1.4" fill="#F1D05A" />
+        <circle class="btn-b" cx="18" cy="5.8" r="1.4" fill="#A78BFA" />
+      </g>
+    </g>
+    <text class="lbl" x="72" y="17" font-size="14.5" fill="#F4EBD0">Game Development</text>
+    <g transform="translate(280, 0)">
+      <use href="#slotEmpty" x="0" />
+      <use href="#slotEmpty" x="80" />
+      <use href="#slotNext" x="160" />
+      <use href="#slotEmpty" x="240" />
+      <use href="#slotEmpty" x="320" />
+      <use class="p1" href="#slotFilled" x="0" />
+      <use class="p2" href="#slotFilled" x="80" />
+      <g clip-path="url(#clipRow3)">
+        <polygon points="-45,0 -5,0 -23,24 -63,24" fill="url(#sheenGrad)">
+          <animateTransform attributeName="transform" type="translate" values="0 0; 420 0; 420 0" keyTimes="0; 0.44; 1" dur="3.6s" begin="0.7s" repeatCount="indefinite" />
+        </polygon>
+      </g>
+    </g>
+    <text class="lbl score-glow" x="726" y="17" font-size="14" fill="#D4AF37" text-anchor="end">2/5</text>
+  </g>
+
+  
+  <g class="lbl" font-size="10" fill="#A39678">
+    <rect x="280" y="198" width="10" height="7" rx="1.5" fill="url(#segGoldAlt)" />
+    <text x="296" y="205">CURRENT LEVEL</text>
+    <rect x="398" y="198" width="10" height="7" rx="1.5" fill="#1A142D" stroke="#D4AF37" stroke-dasharray="2 2" stroke-width="1" />
+    <text x="414" y="205">IN PROGRESS</text>
+    <text x="726" y="205" text-anchor="end">SELF-ASSESSED</text>
+  </g>
 </svg>
