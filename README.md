@@ -79,8 +79,9 @@
 
 - Technology and Information System (SECP1513)
 - Digital Logic (SECR1013)
-- Discrete Structures
-- Hubungan Etnik
+- Discrete Structure (SECI1013)
+- Programming Technique 1 (SECJ1013)
+- Aspirasi Negara Bangsa (ULRS1122)
 
 ## TIS Coursework
 
