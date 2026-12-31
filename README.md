@@ -59,11 +59,16 @@
 </tr>
 </table>
 
+## 🎮 Currently Exploring
+
+<p align="center"><img src="assets/learning-bars.svg" alt="C++ Programming 4/5, Computer Graphics 3/5, Game Development 2/5" width="760" /></p>
+
+*Personal learning progress.*
+
 ## Career Goal
 
 I aim to become a game developer, combining programming, graphics and multimedia to build interactive games and memorable player experiences.
 
-## GitHub Statistics
 
 <p align="center">
   <img height="165" src="https://github-readme-stats.vercel.app/api?username=alfiandaniell&show_icons=true&theme=transparent&title_color=D4AF37&icon_color=D4AF37&hide_border=true" alt="GitHub statistics" />
@@ -103,3 +108,5 @@ Technology and Information System (SECP1513) · UTM · Semester I 2026/2027
 ## Credits
 
 The NALI video and industry talk assignments were group work. Credit belongs to my teammates and the event speakers and organisers. My learning posts describe my contributions.
+
+## 📊 GitHub Activity
