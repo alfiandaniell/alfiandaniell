@@ -1,4 +1,4 @@
-<p align="center"><img src="assets/retro-pixel-banner.svg" alt="Muhammad Alfian Daniell Bin Abdur Razzaq in monochrome pixel art with an animated retro game scene" width="900" /></p>
+<p align="center"><img src="assets/retro-pixel-banner.svg" alt="Alfian Daniell in gold pixel art with an animated retro game scene" width="900" /></p>
 
 <h1 align="center"><img src="assets/typing-name.svg" alt="MUHAMMAD ALFIAN DANIELL BIN ABDUR RAZZAQ" width="850" /></h1>
 
@@ -9,9 +9,9 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/UTM%20Faculty%20of%20Computing-333333?style=flat-square" alt="UTM Faculty of Computing" />
-  <img src="https://img.shields.io/badge/Year%201-333333?style=flat-square" alt="Year 1" />
-  <img src="https://img.shields.io/badge/Status-Learning%20%26%20Building-666666?style=flat-square" alt="Learning and building" />
+  <img src="https://img.shields.io/badge/UTM%20Faculty%20of%20Computing-8B6508?style=flat-square" alt="UTM Faculty of Computing" />
+  <img src="https://img.shields.io/badge/Year%201-8B6508?style=flat-square" alt="Year 1" />
+  <img src="https://img.shields.io/badge/Status-Learning%20%26%20Building-D4AF37?style=flat-square" alt="Learning and building" />
 </p>
 
 <table>
@@ -37,8 +37,8 @@
 </td>
 <td width="50%" valign="top">
 <h3>Skills &amp; Tools</h3>
-<p><img src="https://img.shields.io/badge/C%2B%2B-333333?style=flat-square&logo=cplusplus&logoColor=white" alt="C++" />
-<img src="https://img.shields.io/badge/VS%20Code-333333?style=flat-square&logo=visualstudiocode&logoColor=white" alt="Visual Studio Code" />
+<p><img src="https://img.shields.io/badge/C%2B%2B-8B6508?style=flat-square&logo=cplusplus&logoColor=white" alt="C++" />
+<img src="https://img.shields.io/badge/VS%20Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white" alt="Visual Studio Code" />
 <img src="https://img.shields.io/badge/GitHub-333333?style=flat-square&logo=github&logoColor=white" alt="GitHub" /></p>
 <table>
 <tr><th>Area</th><th>Focus</th></tr>
@@ -107,10 +107,10 @@ The NALI video and industry talk assignments were group work. Credit belongs to 
 ## 📊 GitHub Activity
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=alfiandaniell&show_icons=true&theme=transparent&title_color=888888&icon_color=888888&hide_border=true" alt="GitHub statistics" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=alfiandaniell&layout=compact&theme=transparent&title_color=888888&hide_border=true" alt="Most used languages" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=alfiandaniell&show_icons=true&theme=transparent&title_color=D4AF37&icon_color=D4AF37&hide_border=true" alt="GitHub statistics" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=alfiandaniell&layout=compact&theme=transparent&title_color=D4AF37&hide_border=true" alt="Most used languages" />
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=alfiandaniell&theme=transparent&ring=888888&fire=aaaaaa&currStreakLabel=888888&hide_border=true" alt="Contribution streak" />
+  <img src="https://streak-stats.demolab.com?user=alfiandaniell&theme=transparent&ring=D4AF37&fire=D4AF37&currStreakLabel=D4AF37&hide_border=true" alt="Contribution streak" />
 </p>
