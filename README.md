@@ -51,6 +51,7 @@
 <h3>Featured Work</h3>
 <ul>
 <li><a href="https://youtu.be/DjM271c-T6g">NALI 2026 AI Video</a></li>
+<li><a href="games/retro-pixel-runner/index.html">Retro Pixel Runner game</a></li>
 <li><a href="#tis-coursework">TIS coursework</a></li>
 </ul>
 <h3>Connect</h3>
