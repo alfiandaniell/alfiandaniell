@@ -4,27 +4,58 @@
 
 <h3 align="center">Computer Science Student | Multimedia &amp; Graphic Software</h3>
 <p align="center"><b>Universiti Teknologi Malaysia</b> · Aspiring Game Developer</p>
+<p align="center">
+  <img src="https://img.shields.io/badge/UTM%20Faculty%20of%20Computing-8B6508?style=flat-square" alt="UTM Faculty of Computing" />
+  <img src="https://img.shields.io/badge/Year%201-8B6508?style=flat-square" alt="Year 1" />
+  <img src="https://img.shields.io/badge/Status-Learning%20%26%20Building-D4AF37?style=flat-square" alt="Learning and building" />
+</p>
 
-## About Me
+<table>
+<tr>
+<td width="50%" valign="top">
+<h3>About Me</h3>
+<p>Hi, I'm Alfian, a first-year Computer Science student at UTM. My goal is to become a game developer, combining programming, visual design and multimedia to create engaging games.</p>
+<p>I enjoy learning through group projects, multimedia work and programming practice.</p>
 
-Hi, I'm Alfian, a first-year Computer Science student at UTM. My goal is to become a game developer, combining programming, visual design and multimedia to create engaging games. I learn through group projects, multimedia work and programming practice.
+<h3>Academic Background</h3>
+<ul>
+<li>Universiti Teknologi Malaysia</li>
+<li>Computer Science (Graphics and Multimedia Software)</li>
+<li>Kolej Matrikulasi Johor · Computer Science (2025–2026)</li>
+<li>Coursework: SECP1513 Technology and Information System</li>
+</ul>
 
-## Academic Background
-
-- Universiti Teknologi Malaysia · Computer Science (Graphics and Multimedia Software)
-- Kolej Matrikulasi Johor · Computer Science (2025–2026)
-- Coursework: Technology and Information System, Programming Technique, Digital Logic and Discrete Structure
-
-## Current Focus
-
-- C++ programming and problem-solving
-- Computer graphics and multimedia design
-- Software engineering foundations
-- Creative coding and digital experiences
-
-## Skills & Tools
-
-C++ · Visual Studio Code · GitHub · video editing · visual communication · teamwork
+<h3>Current Focus</h3>
+<ul>
+<li>Programming fundamentals and C++</li>
+<li>Visual design and multimedia</li>
+<li>Game development and software design fundamentals</li>
+<li>CGMA and PERSAKA student communities</li>
+</ul>
+</td>
+<td width="50%" valign="top">
+<h3>Skills &amp; Tools</h3>
+<p><img src="https://img.shields.io/badge/C%2B%2B-8B6508?style=flat-square&amp;logo=cplusplus&amp;logoColor=white" alt="C++" />
+<img src="https://img.shields.io/badge/VS%20Code-007ACC?style=flat-square&amp;logo=visualstudiocode&amp;logoColor=white" alt="Visual Studio Code" />
+<img src="https://img.shields.io/badge/GitHub-333333?style=flat-square&amp;logo=github&amp;logoColor=white" alt="GitHub" /></p>
+<table>
+<tr><th>Area</th><th>Focus</th></tr>
+<tr><td>Programming</td><td>C++ fundamentals</td></tr>
+<tr><td>Multimedia</td><td>Video editing and subtitles</td></tr>
+<tr><td>Design</td><td>Posters and newsletters</td></tr>
+<tr><td>Hardware</td><td>PC assembly lab</td></tr>
+<tr><td>Collaboration</td><td>Group projects and interviews</td></tr>
+</table>
+<h3>Projects</h3>
+<ul>
+<li><a href="https://youtu.be/DjM271c-T6g">NALI 2026 AI Video</a></li>
+<li><a href="#tis-coursework">TIS coursework</a></li>
+</ul>
+<h3>Connect</h3>
+<p><a href="https://www.linkedin.com/in/alfian-daniell-a132b9443/">LinkedIn</a> · <a href="https://github.com/alfiandaniell">GitHub</a></p>
+</td>
+</tr>
+</table>
 
 ## 🎮 Currently Exploring
 
