@@ -67,11 +67,6 @@
 
 <p align="center"><img src="assets/graphics-motion.svg" alt="Animated 3D wireframe torus in gold and violet" width="900" /></p>
 
-## Projects
-
-- [NALI 2026 AI Video](https://youtu.be/DjM271c-T6g)
-- [TIS coursework portfolio](#tis-coursework)
-
 ## TIS Coursework
 
 Technology and Information System (SECP1513) · UTM · Semester I 2026/2027
