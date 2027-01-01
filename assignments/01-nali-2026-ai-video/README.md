@@ -16,8 +16,6 @@
 
 This poster presents the **Student as Manager** approach to Human–AI Synergy for Employability Pedagogy. It brings together industry challenges, managerial role immersion, human–AI collaboration and continuous feedback to help students build work-ready skills. Seeing the framework visually helped me understand how learning activities can connect classroom concepts with workplace practice.
 
-![NALI 2026 Student as Manager poster](nali-highlight-poster.jpg)
-
 ## Project & Reflection
 
 My classmates and I collaborated on a summary video for our Technology and Information System assignment. I helped prepare interview questions, speak with presenters, and bring the footage, subtitles and AI-assisted elements together.
