@@ -22,9 +22,19 @@ Hi, I'm Alfian, a first-year Computer Science student at UTM. My goal is to beco
 - Software engineering foundations
 - Creative coding and digital experiences
 
+## 🎮 Currently Exploring
+
+<p align="center"><img src="assets/learning-bars.svg" alt="Animated learning bars for C++ programming, computer graphics, and game development" width="760" /></p>
+
+*Personal learning progress.*
+
 ## Skills & Tools
 
 C++ · Visual Studio Code · GitHub · video editing · visual communication · teamwork
+
+## Graphics Lab
+
+<p align="center"><img src="assets/graphics-motion.svg" alt="Animated 3D wireframe torus in gold and violet" width="900" /></p>
 
 ## Projects
 
