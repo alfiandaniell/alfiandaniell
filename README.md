@@ -39,9 +39,9 @@ Technology and Information System (SECP1513) · UTM · Semester I 2026/2027
 |---|---|
 | 1 · NALI 2026 AI video | [Video](https://youtu.be/DjM271c-T6g) · [Assignment folder and reflection](assignments/01-nali-2026-ai-video/README.md) |
 | 2 · Industry Talk 1 infographic poster | [Poster PDF](assignments/02-industry-talk-1-poster/poster.pdf) · [Reflection](assignments/02-industry-talk-1-poster/README.md) |
-| 3 · Industry Talk 3 academic report | [Folder and reflection](assignments/03-industry-talk-3-report/README.md) |
-| 4 · Industry Talk 4 newsletter | [Folder and reflection](assignments/04-industry-talk-4-newsletter/README.md) |
-| 5 · PC Assembly Lab | [Folder and reflection](assignments/05-pc-assembly-lab/README.md) |
+| 3 · Industry Talk 3 academic report | [Report PDF](assignments/03-industry-talk-3-report/report.pdf) · [Reflection](assignments/03-industry-talk-3-report/README.md) |
+| 4 · Industry Talk 4 newsletter | [Newsletter PDF](assignments/04-industry-talk-4-newsletter/newsletter.pdf) · [Reflection](assignments/04-industry-talk-4-newsletter/README.md) |
+| 5 · PC Assembly Lab | [Lab evidence PDF](assignments/05-pc-assembly-lab/pc-assembly-lab.pdf) · [Reflection](assignments/05-pc-assembly-lab/README.md) |
 | 6 · Design Thinking low-fidelity prototype | [Folder and reflection](assignments/06-design-thinking-prototype/README.md) |
 
 ## Certificates
