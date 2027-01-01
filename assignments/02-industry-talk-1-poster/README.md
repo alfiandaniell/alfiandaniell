@@ -1,6 +1,6 @@
 # Assignment 2 — Industry Talk 1 Infographic Poster
 
-**Deliverable:** [View the poster](poster.png)  
+**Deliverable:** [View the original poster PDF](poster.pdf)  
 **Talk:** “From Developer to CEO: The Perfect Blend of Technology and Business”
 
 ## What I Gained
@@ -15,4 +15,4 @@ Condensing a long talk into one A4 poster required prioritising the most useful 
 
 I would sketch the information hierarchy first, reduce repeated wording, and ask someone outside the group to review readability before finalising the design.
 
-**Credits:** Group assignment. The uploaded poster image omits the group identification footer.
+**Credits:** Group assignment. Credit belongs to my teammates and the event speaker.

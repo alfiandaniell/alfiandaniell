@@ -1,18 +1,18 @@
 # Assignment 5 — PC Assembly Lab
 
-**Deliverable:** Add selected lab photos or the lab checklist/report here.  
-**LinkedIn reflection:** Add the direct URL to the PC Assembly post here; the generic activity-feed link is not suitable.
+**Deliverable:** [View the original PC Assembly Lab PDF](pc-assembly-lab.pdf)  
+**LinkedIn reflection:** Add the direct URL to your PC Assembly post here; the generic activity-feed link is not suitable.
 
 ## What I Gained
 
-The lab helped me connect computer hardware concepts from class with physical components and the process of assembling a PC.
+The lab helped me connect hardware concepts from class with physical computer components. Taking apart and reassembling a PC with my group made the component layout and assembly process easier to understand.
 
 ## Challenges & Contributions
 
-Working through the assembly as a team gave me practical experience identifying components and coordinating the build. Add one specific challenge and your individual role here so this reflection accurately records your experience.
+We worked together around an unfamiliar computer case and its internal components. The hands-on work helped me practise identifying parts and coordinating the assembly steps.
 
 ## Suggested Improvements
 
-I would document each stage with labelled photos and keep a component checklist so the build process and lessons are easier to review.
+I would take labelled photos at each stage and use a checklist to record component connections and the order of the build.
 
-**Credits:** Add teammates’ names or other acknowledgements if required by the assignment brief.
+**Credits:** Group assignment. Credit belongs to my teammates and the lab instructors.
