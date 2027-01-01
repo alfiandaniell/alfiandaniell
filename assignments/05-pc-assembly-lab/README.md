@@ -12,7 +12,7 @@
 
 ## Lab Evidence
 
-**[Open the PC Assembly Lab PDF](pc-assembly-lab.pdf)**
+**[View the screen-friendly preview](pc-assembly-preview.pdf)** · [Download the original PDF](pc-assembly-lab.pdf)
 
 <!-- Add your selected PC assembly photos here when you upload them. Suggested paths: images/pc-components.jpg and images/pc-assembly.jpg -->
 
