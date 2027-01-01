@@ -12,11 +12,11 @@
 | Location | Universiti Teknologi Malaysia, Johor Bahru |
 | Course | Technology and Information System (SECP1513) |
 
-## Highlight: MindfulPlay AI Interview
+## Highlight: Student as Manager Poster
 
-One of the memorable parts of the event was learning about **MindfulPlay AI**, an approach to emotional regulation and learning readiness. The interview helped me see how AI can support young learners when it is designed around real human needs.
+This poster presents the **Student as Manager** approach to Human–AI Synergy for Employability Pedagogy. It brings together industry challenges, managerial role immersion, human–AI collaboration and continuous feedback to help students build work-ready skills. Seeing the framework visually helped me understand how learning activities can connect classroom concepts with workplace practice.
 
-<!-- Add the MindfulPlay interview photo here after upload. Suggested path: images/mindfulplay-ai-interview.jpg -->
+![NALI 2026 Student as Manager poster](nali-highlight-poster.jpg)
 
 ## Project & Reflection
 
