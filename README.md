@@ -1,5 +1,3 @@
-please edit here 
-
 <p align="center"><img src="assets/retro-pixel-banner.svg" alt="Alfian Daniell in gold pixel art with an animated retro game scene" width="900" /></p>
 
 <h1 align="center"><img src="assets/typing-name.svg" alt="MUHAMMAD ALFIAN DANIELL BIN ABDUR RAZZAQ" width="850" /></h1>
