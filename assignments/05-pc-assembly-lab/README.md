@@ -12,9 +12,11 @@
 
 ## Lab Evidence
 
-**[View the screen-friendly preview](pc-assembly-preview.pdf)** · [Download the original PDF](pc-assembly-lab.pdf)
+[Download the original lab report PDF](pc-assembly-lab.pdf)
 
-<!-- Add your selected PC assembly photos here when you upload them. Suggested paths: images/pc-components.jpg and images/pc-assembly.jpg -->
+![PC assembly lab group photo](pc-assembly-group.jpg)
+
+*Our group during the PC assembly lab.*
 
 ## Project & Reflection
 
