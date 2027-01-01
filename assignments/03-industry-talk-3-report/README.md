@@ -1,18 +1,47 @@
-# Assignment 3 — Industry Talk 3 Academic Report
+# Industry Talk 3: IoT in Action
 
-**Deliverable:** [View the original report PDF](report.pdf)  
-**LinkedIn reflection:** [Open the post](https://www.linkedin.com/feed/update/urn:li:activity:7542492475337359360/)
+> Connected devices can turn real-world data into useful actions when systems are designed with reliability and security in mind.
+
+## Event Overview
+
+| Detail | Information |
+|---|---|
+| Event | TIS Webinar: Industry Talk 3 |
+| Talk | IoT in Action: Connecting Technology to Real-World Solutions |
+| Speaker | Eric Low, Director of AeroGreen Asia Sdn. Bhd. |
+| Date | 16 December 2026 |
+| Platform | Cisco Webex |
+| Deliverable | Academic report |
+
+## Report
+
+**[Open the original academic report PDF](report.pdf)**  
+**[LinkedIn reflection](https://www.linkedin.com/feed/update/urn:li:activity:7542492475337359360/)**
+
+<!-- Add a report cover or talk photo here when you upload one. Suggested path: images/iot-report-cover.jpg -->
+
+## Project & Reflection
+
+The report explores IoT concepts and their use in AeroPod, an indoor urban-farming system. I helped synthesise the speaker’s ideas, write my reflection and keep our group report organised within its page limit.
+
+## Key Takeaway
+
+IoT connects sensing, networking, data storage and applications. In a real deployment, the system also needs security, reliability and clear handling of failures.
 
 ## What I Gained
 
-The report helped me understand how IoT systems connect sensors, microcontrollers, networks, databases and applications to support real-world work such as urban farming. I also learned why security and reliability matter when connected devices handle data and control equipment.
+I learned how sensors, microcontrollers, connectivity, databases and applications work together in an IoT system. The talk also helped me see why security and reliability matter when connected devices collect data and control equipment.
 
 ## Challenges & Contributions
 
-I helped synthesise the speaker’s ideas, write my reflection and keep the report structured within its page limit. The report required selecting useful technical detail while keeping the explanation readable.
+I contributed to summarising the speaker’s ideas and writing my reflection. Selecting useful technical details while keeping the report readable and within the page limit was challenging.
 
 ## Suggested Improvements
 
-I would divide sections and agree on formatting earlier, then leave more time for a shared edit of the citations and technical explanations.
+I would agree on section ownership and formatting earlier, then reserve time for a shared review of technical explanations and references.
 
-**Credits:** Group assignment. Credit belongs to my teammates and the event speakers.
+## Acknowledgments
+
+Thank you to the speaker, event organisers and my teammates.
+
+#IoT #UrbanFarming #ComputerScience #UTM
